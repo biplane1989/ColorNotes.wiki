@@ -152,3 +152,9 @@ RXJAVA
 
 https://viblo.asia/p/rxjava-rxandroid-co-ban-E375z0rjZGW
 https://viblo.asia/p/rxjava-rxandroid-phan-1-nhung-khai-niem-co-ban-YWOZr2rPZQ0
+
+https://viblo.asia/p/design-pattern-observer-V3m5WO8W5O7
+https://ducnxq.blogspot.com/2013/08/observer.html
+https://kipalog.com/posts/Observer-Pattern-trong-Java
+https://viblo.asia/p/rxjava-rxandroid-phan-1-nhung-khai-niem-co-ban-YWOZr2rPZQ0
+https://viblo.asia/p/rxjava-rxandroid-co-ban-E375z0rjZGW
