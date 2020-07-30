@@ -161,3 +161,8 @@ https://viblo.asia/p/rxjava-rxandroid-co-ban-E375z0rjZGW
 
 ADIL
 https://developer.android.com/guide/components/aidl
+AIDL
+https://viblo.asia/p/android-aidl-bWrZn6DwZxw
+https://viblo.asia/p/android-interface-definition-language-aidl-eW65GEMRZDO
+https://viblo.asia/p/android-process-va-do-uu-tien-ByEZkNQyKQ0
+https://viblo.asia/p/tim-hieu-ve-service-trong-android-phan-2-RnB5pGO6lPG
