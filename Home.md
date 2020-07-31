@@ -31,6 +31,8 @@ https://code.tutsplus.com/vi/articles/coding-functional-android-apps-in-kotlin-l
 
 https://codecungtrung.com/kotlin/series-kotlin-vi-dieu/
 
+https://viblo.asia/p/su-khac-nhau-giua-let-apply-with-run-va-also-trong-kotlin-RQqKLNdml7z
+
 LAMBDA
 
 https://viblo.asia/p/higher-order-function-va-lambda-trong-kotlin-ORNZq6p3l0n
