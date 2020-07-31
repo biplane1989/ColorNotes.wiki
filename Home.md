@@ -163,8 +163,13 @@ https://viblo.asia/p/rxjava-rxandroid-co-ban-E375z0rjZGW
 
 ADIL
 https://developer.android.com/guide/components/aidl
-AIDL
 https://viblo.asia/p/android-aidl-bWrZn6DwZxw
 https://viblo.asia/p/android-interface-definition-language-aidl-eW65GEMRZDO
 https://viblo.asia/p/android-process-va-do-uu-tien-ByEZkNQyKQ0
 https://viblo.asia/p/tim-hieu-ve-service-trong-android-phan-2-RnB5pGO6lPG
+
+CustomView
+- không được tạo object trong hàm onDraw vì 1 giây nó gọi vào hàm ondraw 60 lần.
+https://kipalog.com/posts/Android-2D-Graphics--Phan-tich-va-mo-phong-nut-cam-xuc-cua-Android-Facebook-Application
+https://enginebai.com/2018/05/07/android-custom-view/
+https://kipalog.com/posts/Android--Hieu-sau-hon-ve-CustomView-va-Huong-dan-xay-dung-thu-vien-UI-IndicatorView
