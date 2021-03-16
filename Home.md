@@ -33,10 +33,13 @@ https://codecungtrung.com/kotlin/series-kotlin-vi-dieu/
 
 https://viblo.asia/p/su-khac-nhau-giua-let-apply-with-run-va-also-trong-kotlin-RQqKLNdml7z
 
+https://itzone.com.vn/vi/article/tim-hieu-va-su-dung-mot-cach-hop-ly-scoped-function-trong-kotlin/
+
 LAMBDA
 
 https://viblo.asia/p/higher-order-function-va-lambda-trong-kotlin-ORNZq6p3l0n
 https://topdev.vn/blog/lambda-trong-kotlin-la-gi/
+https://cungdev.com/ham-trong-kotlin-nang-cao/
 
 MVVM
 
