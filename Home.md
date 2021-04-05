@@ -79,12 +79,15 @@ https://viblo.asia/p/okhttp-3-l0rvmxmkGyqA
 Data Binding
 
 https://viblo.asia/p/data-binding-trong-android-PDOkqLrWejx
+
 https://viblo.asia/p/data-binding-trong-android-phan-2-MLzGOzLEvpq
+
 https://viblo.asia/p/data-binding-trong-android-phan-3-BDPKNJegKJm
 
 https://kipalog.com/posts/Tim-hieu-ve-data-binding-library
 
 https://www.androidhive.info/android-working-with-databinding/
+
 https://www.androidhive.info/android-databinding-in-recyclerview-profile-screen/
 
 Android Architecture (android jetpack)
@@ -150,25 +153,36 @@ https://viblo.asia/p/kotlin-property-delegation-tai-su-dung-code-hieu-qua-Qpmle2
 
 Fragment
 https://viblo.asia/p/android-co-the-ban-chua-biet-fragment-eW65GxXLKDO
+
 https://viblo.asia/p/khac-nhau-giua-activity-va-fragment-trong-android-yMnKMqkEK7P
+
 https://viblo.asia/p/replace-va-add-fragment-voi-co-che-back-stack-eW65GEmjZDO
 
 RXJAVA
 
 https://viblo.asia/p/rxjava-rxandroid-co-ban-E375z0rjZGW
+
 https://viblo.asia/p/rxjava-rxandroid-phan-1-nhung-khai-niem-co-ban-YWOZr2rPZQ0
 
 https://viblo.asia/p/design-pattern-observer-V3m5WO8W5O7
+
 https://ducnxq.blogspot.com/2013/08/observer.html
+
 https://kipalog.com/posts/Observer-Pattern-trong-Java
+
 https://viblo.asia/p/rxjava-rxandroid-phan-1-nhung-khai-niem-co-ban-YWOZr2rPZQ0
+
 https://viblo.asia/p/rxjava-rxandroid-co-ban-E375z0rjZGW
 
 ADIL
 https://developer.android.com/guide/components/aidl
+
 https://viblo.asia/p/android-aidl-bWrZn6DwZxw
+
 https://viblo.asia/p/android-interface-definition-language-aidl-eW65GEMRZDO
+
 https://viblo.asia/p/android-process-va-do-uu-tien-ByEZkNQyKQ0
+
 https://viblo.asia/p/tim-hieu-ve-service-trong-android-phan-2-RnB5pGO6lPG
 
 CustomView
