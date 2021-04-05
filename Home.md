@@ -173,22 +173,33 @@ https://viblo.asia/p/tim-hieu-ve-service-trong-android-phan-2-RnB5pGO6lPG
 
 CustomView
 - không được tạo object trong hàm onDraw vì 1 giây nó gọi vào hàm ondraw 60 lần.
+
 https://kipalog.com/posts/Android-2D-Graphics--Phan-tich-va-mo-phong-nut-cam-xuc-cua-Android-Facebook-Application
+
 https://enginebai.com/2018/05/07/android-custom-view/
+
 https://kipalog.com/posts/Android--Hieu-sau-hon-ve-CustomView-va-Huong-dan-xay-dung-thu-vien-UI-IndicatorView
 
 Coroutine
+
 https://viblo.asia/p/cung-hoc-kotlin-coroutine-phan-1-gioi-thieu-kotlin-coroutine-va-ky-thuat-lap-trinh-bat-dong-bo-gGJ59xajlX2
+
 https://viblo.asia/p/cung-hoc-kotlin-coroutine-phan-2-build-first-coroutine-with-kotlin-Do7544Ee5M6
 
 AIDL
 https://viblo.asia/p/android-aidl-bWrZn6DwZxw
+
 https://viblo.asia/p/android-interface-definition-language-aidl-eW65GEMRZDO
+
 https://viblo.asia/p/android-process-va-do-uu-tien-ByEZkNQyKQ0
+
 https://viblo.asia/p/tim-hieu-ve-service-trong-android-phan-2-RnB5pGO6lPG
 
 CustomView
 - không được tạo object trong hàm onDraw vì 1 giây nó gọi vào hàm ondraw 60 lần.
+
 https://kipalog.com/posts/Android-2D-Graphics--Phan-tich-va-mo-phong-nut-cam-xuc-cua-Android-Facebook-Application
+
 https://enginebai.com/2018/05/07/android-custom-view/
+
 https://kipalog.com/posts/Android--Hieu-sau-hon-ve-CustomView-va-Huong-dan-xay-dung-thu-vien-UI-IndicatorView
