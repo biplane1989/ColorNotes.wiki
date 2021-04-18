@@ -122,6 +122,14 @@ https://viblo.asia/p/tong-quan-service-trong-android-maGK7M8elj2
 
 https://viblo.asia/p/cung-phan-biet-su-khac-nhau-ve-da-tien-trinh-trong-android-thread-handler-asyntask-service-intentservice-naQZRe6vKvx
 
+INTENT SERVICE
+
+https://vncoder.vn/bai-viet/intent-service-la-gi-vi-du-minh-hoa-intent-service
+
+https://viblo.asia/p/lam-quen-voi-service-trong-android-Az45bxezZxY
+
+https://openplanning.net/10421/android-service
+
 JobScheduler
 
 https://viblo.asia/p/scheduling-of-tasks-voithe-android-jobscheduler-roavrJjbvRM
